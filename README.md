@@ -14,7 +14,6 @@ As you may be able to tell from the title - this project has been through a few 
 <li>Navigate to localhost:3000 on your browswer</li>
 </li>Create an account with your email and password and practice depositing and withdrawling "money" which keeping track of your account status</li>
 
-![Alt text](https://github.com/mjgaultney/NewBadBank/blob/main/VScode.png?raw=true "VScode")
 ![Alt text](https://github.com/mjgaultney/NewBadBank/blob/main/docker.png?raw=true "Docker")
 ![Alt text](https://github.com/mjgaultney/NewBadBank/blob/main/badbank.png?raw=true "Log In")
 
@@ -25,7 +24,7 @@ The technology used in this are google chrome, react, docker, visual studio, nod
 <h3>Features:</h3> In this application you will be able to sign up for an account with the bank, log in with the password and user name, check your balance, deposit "money" and withdrawl "money" as well as check the membership rolls with the current account balances. 
 
 <h2>License</h2> 
-Copyright 2021 mjgaultney@gmail.com
+Copyright 2021 mjgaultney
 
 Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
 
